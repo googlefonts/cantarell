@@ -1,6 +1,7 @@
 buildVariable: false
+removeOutlineOverlaps: false
 sources:
   - Cantarell-Regular.glyphs
   - Cantarell-Bold.glyphs
-  - Cantarell-Oblique.glyphs
-  - Cantarell-BoldOblique.glyphs
+  - Cantarell-Italic.glyphs
+  - Cantarell-BoldItalic.glyphs
